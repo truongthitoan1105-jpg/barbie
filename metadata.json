@@ -1,0 +1,6 @@
+{
+  "name": "Quán Bếp Việt & Trà Sữa - Vietnamese Kitchen Rush",
+  "description": "Tựa game mô phỏng nấu ăn và quản lý nhà hàng ẩm thực Việt Nam: Nấu Phở Bò, làm Bánh Mì giòn rụm, lắc Trà Sữa trân châu và cuốn Gỏi Cuốn phục vụ thực khách!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
